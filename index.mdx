@@ -1,133 +1,56 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
-icon: 'star'
+title: "OpenCursor: Open-source AI code editor, no subscription"
+description: "OpenCursor is a VS Code fork with built-in AI coding features. Bring your own API keys for OpenAI, Anthropic, Gemini, or run local models with Ollama."
 ---
 
-## Setting up
+OpenCursor is a free, open-source AI code editor built on VS Code. Unlike subscription-based AI editors, OpenCursor lets you bring your own API keys — connect OpenAI, Anthropic, Gemini, or run fully local models via Ollama with no monthly fees.
 
-Get your documentation site up and running in minutes.
-
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
-
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
-
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
+<CardGroup cols={2}>
+  <Card title="Get started" icon="rocket" href="/introduction">
+    Learn what OpenCursor is and how it compares to other AI editors.
   </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
+  <Card title="Install OpenCursor" icon="download" href="/installation">
+    Download or build OpenCursor for macOS, Windows, or Linux.
   </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+  <Card title="Quickstart" icon="bolt" href="/quickstart">
+    Configure your AI provider and start coding with AI in minutes.
   </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
+  <Card title="Add your API keys" icon="key" href="/configuration/api-keys">
+    Set up OpenAI, Anthropic, Gemini, or local Ollama keys.
   </Card>
-</Columns>
+</CardGroup>
 
-## Create beautiful pages
+## Core AI features
 
-Everything you need to create world-class documentation.
+<CardGroup cols={2}>
+  <Card title="AI chat" icon="message" href="/ai-features/ai-chat">
+    Open a chat panel with Cmd+L to ask questions about your codebase.
+  </Card>
+  <Card title="Tab autocomplete" icon="wand-magic-sparkles" href="/ai-features/autocomplete">
+    Context-aware code completions that appear as you type.
+  </Card>
+  <Card title="AI agents" icon="robot" href="/ai-features/agents">
+    Autonomous coding agents that plan, write, and iterate on code.
+  </Card>
+  <Card title="Code intelligence" icon="brain" href="/ai-features/code-intelligence">
+    Review, explain, test generation, refactoring, and documentation.
+  </Card>
+</CardGroup>
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+## Getting started in 3 steps
 
-## Make your content agent ready
+<Steps>
+  <Step title="Download or build OpenCursor">
+    Clone the repository and run `npm install && npm run compile-fast && ./scripts/code.sh`, or download a pre-built release from GitHub.
+  </Step>
+  <Step title="Add your API key">
+    Open **Settings** → **OpenCursor: AI Configuration** and paste your OpenAI, Anthropic, or Gemini API key. For local models, install Ollama and select it as your provider.
+  </Step>
+  <Step title="Start coding with AI">
+    Press `Cmd+L` (macOS) or `Ctrl+L` (Windows/Linux) to open the AI chat panel. Press `Cmd+I` / `Ctrl+I` anywhere in the editor for inline AI editing.
+  </Step>
+</Steps>
 
-Make your docs work for humans and AI agents alike.
-
-<Columns cols={2}>
-  <Card
-    title="Prompt component"
-    icon="robot"
-    href="/agent-ready/prompt"
-  >
-    Embed shareable AI prompts readers can copy or open in Cursor.
-  </Card>
-  <Card
-    title="Visibility"
-    icon="eye"
-    href="/agent-ready/visibility"
-  >
-    Show different content to humans and agents reading your docs.
-  </Card>
-  <Card
-    title="Contextual menu"
-    icon="bolt"
-    href="/agent-ready/contextual"
-  >
-    Give readers one-click access to Claude, ChatGPT, Cursor, and more.
-  </Card>
-  <Card
-    title="AI coding tools"
-    icon="wand-magic-sparkles"
-    href="/ai-tools/claude-code"
-  >
-    Set up Claude Code, Cursor, or Windsurf with Mintlify's skill.
-  </Card>
-</Columns>
-
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+<Note>
+  OpenCursor is pre-1.0 and under active development. Some features may change. Check the [roadmap](/development/roadmap) for current status and upcoming plans.
+</Note>
